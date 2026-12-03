@@ -24,7 +24,7 @@ jobs:
       - run: bun install --frozen-lockfile
       - run: bunx tsc -p .
       - run: bun test
-      - uses: astral-sh/setup-uv@v10.4.0
+      - uses: astral-sh/setup-uv@v10.4.2
       - run: uv run --frozen pytest
       - run: uv run --frozen ruff check
       - run: uv run --frozen ruff format --check
