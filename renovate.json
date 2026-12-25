@@ -13,6 +13,11 @@
   ],
   "packageRules": [
     {
+      "description": "uv refuses a Python package younger than 3 days (exclude-newer in pyproject.toml), so Renovate waits as long before it proposes one",
+      "matchManagers": ["pep621"],
+      "minimumReleaseAge": "3 days"
+    },
+    {
       "description": "The core and core-systemd base images move together, by digest",
       "matchDatasources": ["docker"],
       "matchPackageNames": ["ghcr.io/plume-works/core", "ghcr.io/plume-works/core-systemd"],
