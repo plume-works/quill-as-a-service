@@ -12,6 +12,10 @@ dev = [
 
 [tool.uv]
 package = false
+# The same wait as minimumReleaseAge in renovate.json, for every package in uv.lock. It also holds
+# security fixes: to take one sooner, add exclude-newer-package = { <name> = false }, and
+# remove it once the release is 3 days old.
+exclude-newer = "3 days"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
