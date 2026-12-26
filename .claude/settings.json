@@ -1,0 +1,13 @@
+{
+  "enabledPlugins": {
+    "agentdev-iwe@agent-devcontainer": true
+  },
+  "extraKnownMarketplaces": {
+    "agent-devcontainer": {
+      "source": {
+        "source": "github",
+        "repo": "plume-works/agent-devcontainer"
+      }
+    }
+  }
+}
