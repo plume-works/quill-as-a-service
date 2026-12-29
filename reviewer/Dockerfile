@@ -2,7 +2,7 @@
 FROM ghcr.io/plume-works/core:edge@sha256:dcb05b05ece64dd4d080fdd47b24376048143a7c060393df80604397c25d5edf
 
 # renovate: datasource=git-refs depName=https://github.com/plume-works/agent-devcontainer currentValue=main
-ARG AGENTDEV_COMMIT=e1c295cbd13ac6d15b890b3760141d88b499e4ad
+ARG AGENTDEV_COMMIT=fedd42e581fc66905c6bb0bf6c965080c3e1803d
 
 RUN git init -q /opt/agent-devcontainer \
   && git -C /opt/agent-devcontainer fetch -q --depth 1 \
