@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
 # Runs under sysbox; the reviewer containers run on its inner engine.
-FROM ghcr.io/plume-works/core-systemd:edge@sha256:cdda3e325e0947bc2d1738be7cff585857aefe8babb6783d53326606f97db7f4
+FROM ghcr.io/plume-works/core-systemd:edge@sha256:0d496a6c018b646e69215c25d354332c32d6c72c017fd97032432518cefca3f9
 
 COPY package.json tsconfig.json /opt/quill/
 COPY src /opt/quill/src
