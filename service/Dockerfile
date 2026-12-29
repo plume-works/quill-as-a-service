@@ -1,4 +1,4 @@
-# syntax=docker/dockerfile:1
+# syntax=docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
 # Runs under sysbox; the reviewer containers run on its inner engine.
 FROM ghcr.io/plume-works/core-systemd:edge@sha256:3a95eeaff375ca90165a9a25d270a7b96443bf9a026440ee30c284425f188b0f
 
