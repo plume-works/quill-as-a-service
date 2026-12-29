@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
-FROM ghcr.io/plume-works/core:edge@sha256:bc77f7c6db2fedfe1bb7e4d58a75c80836c61d3fb6d37e146c3529c4e7665d83
+FROM ghcr.io/plume-works/core:edge@sha256:dcb05b05ece64dd4d080fdd47b24376048143a7c060393df80604397c25d5edf
 
 # renovate: datasource=git-refs depName=https://github.com/plume-works/agent-devcontainer currentValue=main
 ARG AGENTDEV_COMMIT=383b17838832c7218dfd56d6cd705b63f697cef3
