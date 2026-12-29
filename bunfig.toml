@@ -1,0 +1,4 @@
+[install]
+# 3 days in seconds, for every package in bun.lock. To take a security fix sooner, name it in
+# minimumReleaseAgeExcludes. See ADR-0002 of plume-works/agent-main.
+minimumReleaseAge = 259200
